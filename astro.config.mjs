@@ -12,7 +12,7 @@ export default defineConfig({
 
   integrations: [
     sitemap({
-      filter: (page) => !/\/(privacidad|terminos|404)\/?$/.test(page),
+      filter: (page) => !/\/(privacidad|terminos|gracias|404)\/?$/.test(page),
       serialize(item) {
         const url = item.url;
 
