@@ -1,0 +1,137 @@
+---
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout
+  title="Mensaje enviado"
+  description="Gracias por contactar a Perscon. Hemos recibido tu consulta y te responderemos en menos de 24 horas hábiles."
+  canonical="/gracias/"
+  noindex={true}
+  nofollow={true}
+  breadcrumbs={[{ name: "Gracias", url: "/gracias/" }]}
+>
+  <section class="bg-carbon-950 border-b border-carbon-800">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14 lg:py-18">
+      <nav
+        class="flex items-center gap-2 text-xs text-steel-600 mb-8"
+        aria-label="Ruta de navegación"
+      >
+        <a
+          href="/"
+          class="hover:text-white transition-colors duration-150"
+          style="font-family: var(--font-body);"
+        >
+          Inicio
+        </a>
+        <span aria-hidden="true">/</span>
+        <a
+          href="/contacto/"
+          class="hover:text-white transition-colors duration-150"
+          style="font-family: var(--font-body);"
+        >
+          Contacto
+        </a>
+        <span aria-hidden="true">/</span>
+        <span
+          class="text-steel-400"
+          aria-current="page"
+          style="font-family: var(--font-body);"
+        >
+          Gracias
+        </span>
+      </nav>
+
+      <div class="max-w-2xl">
+        <p
+          class="text-[10px] font-semibold tracking-[0.2em] uppercase text-cofepris-500 mb-4 flex items-center gap-2"
+          style="font-family: var(--font-body);"
+        >
+          <span
+            class="w-6 h-px bg-cofepris-700 inline-block"
+            aria-hidden="true"
+          ></span>
+          Consulta recibida
+        </p>
+        <h1
+          class="text-3xl lg:text-4xl font-bold text-white tracking-tight leading-tight"
+          style="font-family: var(--font-display);"
+        >
+          Gracias por comunicarte con{" "}
+          <span class="text-cofepris-500">PERSCON</span>.
+        </h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-off-white border-t border-steel-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 lg:py-16">
+      <div class="max-w-2xl mx-auto">
+        <div class="bg-white border border-steel-200 rounded-xl px-6 py-9 sm:px-10 sm:py-12 text-center">
+          <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-cofepris-50 border border-cofepris-100 flex items-center justify-center">
+            <svg
+              class="w-7 h-7 text-cofepris-700"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              ></path>
+            </svg>
+          </div>
+
+          <h2
+            class="text-2xl font-bold text-carbon-900 mb-3"
+            style="font-family: var(--font-display);"
+          >
+            Tu mensaje fue enviado correctamente
+          </h2>
+          <p
+            class="text-sm leading-relaxed text-steel-500 max-w-lg mx-auto"
+            style="font-family: var(--font-body);"
+          >
+            Hemos recibido tu información. Nuestro equipo te responderá en menos
+            de 24 horas hábiles para revisar tu caso y orientarte sobre los
+            siguientes pasos.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-8">
+            <a
+              href="/"
+              class="w-full sm:w-auto inline-flex items-center justify-center bg-cofepris-700 hover:bg-cofepris-600 active:bg-cofepris-800 text-white font-semibold px-6 py-3 rounded-lg text-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-cofepris-500 focus:ring-offset-2"
+              style="font-family: var(--font-body);"
+            >
+              Volver al inicio
+            </a>
+            <a
+              href="/licencias-cofepris/"
+              class="w-full sm:w-auto inline-flex items-center justify-center border border-steel-200 bg-white hover:bg-steel-50 text-carbon-900 font-semibold px-6 py-3 rounded-lg text-sm transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-cofepris-500 focus:ring-offset-2"
+              style="font-family: var(--font-body);"
+            >
+              Conocer servicios
+            </a>
+          </div>
+        </div>
+
+        <p
+          class="text-xs text-center text-steel-400 mt-5"
+          style="font-family: var(--font-body);"
+        >
+          ¿Necesitas una respuesta inmediata?
+          <a
+            href="https://wa.me/5215579113086"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-cofepris-700 hover:text-cofepris-600 transition-colors"
+          >
+            Escríbenos por WhatsApp
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
